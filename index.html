@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Auto Festival</title>
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <a href="/" class="header__logo"
+          ><img src="images/icons/logos.svg" alt="logo" class="header__image"
+        /></a>
+        <nav class="header__menu hidden-mobile">
+          <ul class="header__list">
+            <li class="header__item">
+              <a href="#" class="header__link">Участники</a>
+            </li>
+            <li class="header__item">
+              <a href="#" class="header__link">Расписание</a>
+            </li>
+            <li class="header__item">
+              <a href="#" class="header__link">Активности</a>
+            </li>
+            <li class="header__item">
+              <a href="#" class="header__link">Билеты</a>
+            </li>
+          </ul>
+        </nav>
+        <button
+          class="header__burger-button burger-button visible-mobile"
+          type="button"
+          id="burger-button"
+        ></button>
+      </header>
+    </div>
+
+    <dialog class="mobile-overlay visually-hidden" id="mobile-overlay">
+      <button
+        class="mobile-overlay__close-button"
+        type="submit"
+        id="close-button"
+      ></button>
+      <div class="mobile-overlay__body">
+        <ul class="mobile-overlay__list">
+          <li class="mobile-overlay__item">
+            <a href="#" class="mobile-overlay__link">Участники</a>
+          </li>
+          <li class="mobile-overlay__item">
+            <a href="#" class="mobile-overlay__link">Расписание</a>
+          </li>
+          <li class="mobile-overlay__item">
+            <a href="#" class="mobile-overlay__link">Активности</a>
+          </li>
+          <li class="mobile-overlay__item">
+            <a href="#" class="mobile-overlay__link">Билеты</a>
+          </li>
+        </ul>
+      </div>
+      <div class="mobile-overlay__footer">
+        <a href="mailto:info@lastochka-car.ru" class="mobile-overlay__mail"
+          >info@lastochka-car.ru</a
+        >
+        <span class="mobile-overlay__text">По всем вопросам</span>
+      </div>
+    </dialog>
+
+    <script src="scripts/menu.js" defer></script>
+  </body>
+</html>

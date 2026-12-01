@@ -1,0 +1,13 @@
+
+
+// @mixin fluid-text($max: 48, $min: 16) {
+//   font-size: clamp(#{$min}px, math.div($max, 1440) * 100vw, #{$max}px);
+// }
+@mixin fluid-text($max-px, $min-px, $min-vw, $max-vw) {
+    $slope: math.div($max-px - $min-px, $max-vw - $min-vw);
+    $intercept-rem: math.div($min-px - $slope * $min-vw, 16);
+
+    font-size: clamp(#{math.div($min-px, 16)}rem,
+        #{$intercept-rem}rem + #{$slope * 100}vw,
+        #{math.div($max-px, 16)}rem);
+}

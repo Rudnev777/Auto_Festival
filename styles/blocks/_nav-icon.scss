@@ -1,0 +1,39 @@
+@use "../media" as *;
+
+.nav-icon {
+    width: 85px;
+    aspect-ratio: 1;
+    background-color: var(--color-green);
+    border-radius: var(--border-radius-circle);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    @include tablet {
+        width: 60px;
+    }
+
+    @include mobile {
+        width: 50px;
+    }
+
+    &__image {
+        @include tablet {
+            width: 28px;
+        }
+
+        @include mobile {
+            width: 24px;
+        }
+    }
+}
+
+//   <div class="nav-icon">
+//       <img
+//         src="images/icons/map.svg"
+//         alt="map"
+//         class="nav-icon__image"
+//         height="41"
+//         width="41"
+//       />
+//     </div>

@@ -1,0 +1,177 @@
+@use "media" as *;
+
+:root {
+  --color-dark: #1e1e25;
+  --color-blue: #1f5dfd;
+  --color-green: #9bfd1f;
+  --color-gray-light: #e7e7e9;
+  --color-gray: #9090a6;
+  --color-gray-muted: #d1d1de;
+  --color-light: #ffffff;
+
+  --transition-duraction: 0.2s;
+
+  --font-size-headline-1: 5.375rem; // 86px
+  --font-size-headline-2: 3.125rem; // 50px
+  --font-size-headline-3: 1.875rem; // 30px
+  --font-size-numeric: 3.125rem; // 50px
+  --font-size-descriptor: 1.25rem; // 20px
+  --font-size-text-large: 1rem; // 16px
+  --font-size-text-small: 0.875rem; // 14px
+  --font-size-menu-text: 0.875rem; // 14px
+  --font-size-tags: 0.875rem; // 14px
+  --font-size-button: 0.875rem; // 14px
+  --font-size-price: 1.5625rem; // 25px
+
+  --line-height-headline-1: 1;
+  --line-height-headline-2: 1;
+  --line-height-headline-3: 1.5;
+  --line-height-numeric: 1;
+  --line-height-descriptor: 1.5;
+  --line-height-text-large: 1.5;
+  --line-height-text-small: 1.3;
+  --line-height-menu-text: 1;
+  --line-height-tags: 1.5;
+  --line-height-button: 1.5;
+  --line-height-price: 1;
+
+  --container-width: 1530px;
+
+  --border-radius: 40px;
+  --border-radius-circle: 50%;
+
+  @include tablet {
+    --font-size-headline-1: 3.125rem; // 50px
+    --font-size-headline-2: 2.5rem; // 40px
+    --font-size-headline-3: 1.375rem; // 22px
+    --font-size-numeric: 1.875rem; // 30px
+    --font-size-descriptor: 1.125rem; // 18px
+    --font-size-text-large: 0.9375rem; // 15px
+    --font-size-text-small: 0.875rem; // 14px
+    --font-size-button: 0.75rem; // 12px
+    --font-size-price: 1.25rem; // 20px
+
+    --line-height-headline-3: 1.4;
+    --line-height-button: 1.4;
+
+    --container-width: 930px;
+  }
+
+  @include mobile {
+    --font-size-headline-1: 1.875rem; // 30px
+    --font-size-headline-2: 1.375rem; // 22px
+    --font-size-headline-3: 1.125rem; // 18px
+    --font-size-numeric: 1.625rem; // 26px
+    --font-size-descriptor: 1rem; // 16px
+    --font-size-text-large: 0.875rem; // 14px
+    --font-size-text-small: 0.875rem; // 14px
+    --font-size-price: 1.125rem;
+
+    --border-radius: 20px;
+  }
+}
+
+// @use "media" as *;
+// @use "sass:math";
+
+// @function fluid-clamp($min, $max, $min-w, $max-w) {
+//     $min-rem: math.div($min, 16);
+//     $max-rem: math.div($max, 16);
+
+//     $slope: math.div($max - $min, $max-w - $min-w);
+//     $intercept-rem: math.div($min - $slope * $min-w, 16);
+//     $slope-vw: $slope * 100;
+
+//     @return clamp(#{$min-rem}rem, #{$intercept-rem}rem + #{$slope-vw}vw, #{$max-rem}rem);
+// }
+
+// $fs-h1-desktop: 86;
+// $fs-h1-tablet: 50;
+// $fs-h1-mobile: 30;
+
+// $fs-h2-desktop: 50;
+// $fs-h2-tablet: 40;
+// $fs-h2-mobile: 22;
+
+// $fs-h3-desktop: 30;
+// $fs-h3-tablet: 22;
+// $fs-h3-mobile: 18;
+
+// $fs-numeric-desktop: 50;
+// $fs-numeric-tablet: 30;
+// $fs-numeric-mobile: 26;
+
+// $fs-descriptor-desktop: 20;
+// $fs-descriptor-tablet: 18;
+// $fs-descriptor-mobile: 16;
+
+// $fs-text-large-desktop: 16;
+// $fs-text-large-tablet: 15;
+// $fs-text-large-mobile: 14;
+
+// $fs-button-desktop: 14;
+// $fs-button-tablet: 12;
+
+// $fs-price-desktop: 25;
+// $fs-price-tablet: 20;
+// $fs-price-mobile: 18;
+
+// :root {
+
+//     --color-dark: #1E1E25;
+//     --color-blue: #1F5DFD;
+//     --color-green: #9BFD1F;
+//     --color-gray-light: #E7E7E9;
+//     --color-gray: #9090A6;
+//     --color-gray-muted: #D1D1DE;
+//     --color-light: #FFFFFF;
+
+//     --font-size-headline-1: #{fluid-clamp($fs-h1-tablet, $fs-h1-desktop, 1024, 1920)};
+//     --font-size-headline-2: #{fluid-clamp($fs-h2-tablet, $fs-h2-desktop, 1024, 1920)};
+//     --font-size-headline-3: #{fluid-clamp($fs-h3-tablet, $fs-h3-desktop, 1024, 1920)};
+//     --font-size-numeric: #{fluid-clamp($fs-numeric-tablet, $fs-numeric-desktop, 1024, 1920)};
+//     --font-size-descriptor: #{fluid-clamp($fs-descriptor-tablet, $fs-descriptor-desktop, 1024, 1920)};
+//     --font-size-text-large: #{fluid-clamp($fs-text-large-tablet, $fs-text-large-desktop, 1024, 1920)};
+//     --font-size-text-small: 0.875rem;
+//     --font-size-menu-text: 0.875rem;
+//     --font-size-tags: 0.875rem;
+//     --font-size-button: #{fluid-clamp($fs-button-tablet, $fs-button-desktop, 1024, 1920)};
+//     --font-size-price: #{fluid-clamp($fs-price-tablet, $fs-price-desktop, 1024, 1920)};
+
+//     --line-height-headline-1: 1;
+//     --line-height-headline-2: 1;
+//     --line-height-headline-3: 1.5;
+//     --line-height-numeric: 1;
+//     --line-height-descriptor: 1.5;
+//     --line-height-text-large: 1.5;
+//     --line-height-text-small: 1.3;
+//     --line-height-menu-text: 1;
+//     --line-height-tags: 1.5;
+//     --line-height-button: 1.5;
+//     --line-height-price: 1;
+
+//     --container-width: 1530px;
+
+//     --border-radius: 40px;
+//     --border-radius-circle: 50%;
+
+//     @include tablet {
+//         --font-size-headline-1: #{fluid-clamp($fs-h1-mobile, $fs-h1-tablet, 320, 1024)};
+//         --font-size-headline-2: #{fluid-clamp($fs-h2-mobile, $fs-h2-tablet, 320, 1024)};
+//         --font-size-headline-3: #{fluid-clamp($fs-h3-mobile, $fs-h3-tablet, 320, 1024)};
+//         --font-size-numeric: #{fluid-clamp($fs-numeric-mobile, $fs-numeric-tablet, 320, 1024)};
+//         --font-size-descriptor: #{fluid-clamp($fs-descriptor-mobile, $fs-descriptor-tablet, 320, 1024)};
+//         --font-size-text-large: #{fluid-clamp($fs-text-large-mobile, $fs-text-large-tablet, 320, 1024)};
+//         --font-size-price: #{fluid-clamp($fs-price-mobile, $fs-price-tablet, 320, 1024)};
+
+//         --line-height-headline-3: 1.4;
+//         --line-height-button: 1.4;
+
+//         --container-width: 930px;
+//     }
+
+//     @include mobile {
+//         --border-radius: 20px;
+//     }
+
+// }
