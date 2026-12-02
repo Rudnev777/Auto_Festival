@@ -1,14 +1,14 @@
 const openBtn = document.getElementById("burger-button")
 const closeBtn = document.getElementById("close-button")
-const dailog = document.getElementById("mobile-overlay")
-if (openBtn && dailog && closeBtn) {
+const dialog = document.getElementById("mobile-overlay")
+if (openBtn && dialog && closeBtn) {
   openBtn.addEventListener("click", () => {
-    dailog.showModal()
-    dailog.classList.remove("visually-hidden");
+    dialog.showModal()
+    dialog.classList.remove("visually-hidden")
   })
 
   closeBtn.addEventListener("click", () => {
-    dailog.close()
-    dailog.classList.add("visually-hidden");
+    dialog.close()
+    dialog.classList.add("visually-hidden")
   })
 }

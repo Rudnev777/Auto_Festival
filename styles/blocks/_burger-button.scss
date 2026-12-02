@@ -3,29 +3,29 @@
 .burger-button {
   border: none;
   background-color: transparent;
-  width: 23px;
-  height: 18px;
+  width: 40px;
+  aspect-ratio: 1;
 
   position: relative;
 
   &::after {
     position: absolute;
     content: "";
-    width: 100%;
+    width: 23px;
     height: 2px;
     left: 0;
     background-color: var(--color-dark);
     box-shadow:
       0 6px var(--color-dark),
       0 -6px var(--color-dark);
-    transition: var(--transition-duraction);
+    transition: var(--transition-duration);
   }
   @include hover {
-    &::after{
-    background-color: var(--color-blue);
-    box-shadow:
-      0 6px var(--color-blue),
-      0 -6px var(--color-blue);
+    &::after {
+      background-color: var(--color-blue);
+      box-shadow:
+        0 6px var(--color-blue),
+        0 -6px var(--color-blue);
     }
   }
 }

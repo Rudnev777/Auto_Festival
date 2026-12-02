@@ -1,31 +1,31 @@
 @use "../media" as *;
 
 .nav-icon {
-    width: 85px;
-    aspect-ratio: 1;
-    background-color: var(--color-green);
-    border-radius: var(--border-radius-circle);
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  height: 85px;
+  aspect-ratio: 1;
+  background-color: var(--color-green);
+  border-radius: var(--border-radius-circle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  object-fit: cover;
+  @include tablet {
+    height: 60px;
+  }
 
+  @include mobile {
+    height: 50px;
+  }
+
+  &__image {
     @include tablet {
-        width: 60px;
+      width: 28px;
     }
 
     @include mobile {
-        width: 50px;
+      width: 24px;
     }
-
-    &__image {
-        @include tablet {
-            width: 28px;
-        }
-
-        @include mobile {
-            width: 24px;
-        }
-    }
+  }
 }
 
 //   <div class="nav-icon">

@@ -2,11 +2,11 @@
 
 .container {
   box-sizing: content-box;
-  max-width: 1530px;
+  max-width: var(--container-width);
   padding-inline: 45px;
   margin-inline: auto;
-  @include mobile{
-      padding-inline: 20px;
+  @include mobile {
+    padding-inline: 20px;
   }
 }
 
