@@ -1,0 +1,87 @@
+@use "../media" as *;
+
+.footer {
+  margin-top: 160px;
+  padding: 80px 100px;
+  background-color: var(--color-blue);
+  color: var(--color-light);
+  border-radius: var(--border-radius-full);
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: space-between;
+  row-gap: 160px;
+
+  @include tablet {
+    margin-top: 80px;
+    padding: 50px;
+    row-gap: 150px;
+  }
+
+  @include mobile {
+    width: 100vw;
+    padding: 40px 20px;
+    row-gap: 50px;
+    border-radius: 0;
+    border-top-left-radius: var(--border-radius-full);
+    border-top-right-radius: var(--border-radius-full);
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    row-gap: 15px;
+    font-weight: 400;
+    @include tablet {
+      flex-direction: column-reverse;
+    }
+  }
+
+  &__text {
+    font-size: var(--font-size-descriptor);
+    line-height: var(--line-height-descriptor);
+  }
+  &__mail {
+    font-size: var(--font-size-headline-2);
+    line-height: var(--line-height-headline-2);
+  }
+  &__info {
+    width: 100%;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    @include mobile {
+      row-gap: 35px;
+      align-items: start;
+      flex-direction: column;
+    }
+  }
+
+  &__logos {
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px;
+    @include mobile {
+      order: 1;
+    }
+  }
+
+  &__year {
+    font-size: var(--font-size-tags);
+    line-height: var(--line-height-tags);
+    font-weight: 400;
+    @include mobile {
+      order: 3;
+    }
+  }
+
+  &__agreement {
+    text-decoration: underline;
+    font-size: var(--font-size-tags);
+    line-height: var(--line-height-tags);
+    font-weight: 300;
+    @include mobile {
+      order: 2;
+    }
+  }
+}

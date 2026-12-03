@@ -5,6 +5,7 @@ if (openBtn && dialog && closeBtn) {
   openBtn.addEventListener("click", () => {
     dialog.showModal()
     dialog.classList.remove("visually-hidden")
+
   })
 
   closeBtn.addEventListener("click", () => {

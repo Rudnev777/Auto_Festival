@@ -36,7 +36,7 @@
   --line-height-price: 1;
 
   --container-width: 1530px;
-
+  --border-radius-full: 50px;
   --border-radius: 40px;
   --border-radius-circle: 50%;
 
@@ -54,6 +54,7 @@
     --line-height-headline-3: 1.4;
     --line-height-button: 1.4;
 
+    --border-radius-full: 40px;
   }
 
   @include mobile {
@@ -66,6 +67,7 @@
     --font-size-text-small: 0.875rem; // 14px
     --font-size-price: 1.125rem;
 
+    --border-radius-full: 30px;
     --border-radius: 20px;
   }
 }

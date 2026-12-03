@@ -8,6 +8,12 @@
   @include mobile {
     padding-inline: 20px;
   }
+
+  &__max {
+    @include mobile {
+      padding-inline: 0;
+    }
+  }
 }
 
 .visually-hidden {
